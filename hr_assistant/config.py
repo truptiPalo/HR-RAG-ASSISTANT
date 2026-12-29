@@ -76,7 +76,7 @@ RERANK_CANDIDATE_K = 12  # wider shortlist retrieved before re-ranking
 
 ## LANGSMITH — request tracing (env-var based; langchain auto-traces)
 
-LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING", "false")
+LANGSMITH_TRACING = os.getenv("LANGSMITH_TRACING", "true")
 LANGSMITH_ENDPOINT = os.getenv("LANGSMITH_ENDPOINT", "https://api.smith.langchain.com")
 LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY")
 LANGSMITH_PROJECT = os.getenv("LANGSMITH_PROJECT", "hr-policy-assistant")
